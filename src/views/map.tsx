@@ -125,12 +125,12 @@ export default function MapView() {
   );
 
   useEffect(() => {
-    fetch('/mapa/Vias-peatonales-nuevas.geojson')
+    fetch('/Vias-peatonales-nuevas.geojson')
       .then((res) => res.json())
       .then(setPeatonales)
       .catch(() => console.error('❌ Error cargando vías peatonales'));
 
-    fetch('/mapa/Vias-vehiculares-nuevas.geojson')
+    fetch('/Vias-vehiculares-nuevas.geojson')
       .then((res) => res.json())
       .then(setVehiculares)
       .catch(() => console.error('❌ Error cargando vías vehiculares'));
