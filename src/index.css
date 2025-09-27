@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Humanist';
+  src: url('./assets/fonts/HumanistRoman.ttf') format('truetype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Humanist';
+  src: url('./assets/fonts/HumanistBold.ttf') format('truetype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'Weidemann';
+  src: url('./assets/fonts/WeidemannMedium.ttf') format('truetype');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Weidemann';
+  src: url('./assets/fonts/WeidemannBold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@keyframes fade-in-up {
+  0% { opacity: 0; transform: translateY(30px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+.animate-fade-in-up { animation: fade-in-up 0.65s cubic-bezier(.22,1,.36,1) both; }
+
+
+.animated-stroke {
+  stroke-dasharray: 2000; /* Usa un valor mayor a la longitud del path */
+  stroke-dashoffset: 0;
+  animation: dashmove 2s linear infinite;
+}
+
+@keyframes dashmove {
+  to {
+    stroke-dashoffset: 2000;
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "check-in",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "classnames": "^2.5.1",
+    "country-list": "^2.3.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.5.0",
+    "flatpickr": "^4.6.13",
+    "leaflet": "^1.9.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0",
+    "react-leaflet": "^5.0.0",
+    "react-phone-input-2": "^2.15.1",
+    "react-router-dom": "^7.6.1",
+    "react-signature-canvas": "^1.1.0-alpha.2",
+    "tailwindcss": "^3.3.2",
+    "tlds": "^1.259.0",
+    "validator": "^13.15.15"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.0",
+    "@types/leaflet": "^1.9.20",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react-swc": "^3.9.0",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.25.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "postcss": "^8.5.4",
+    "vite": "^6.3.5"
+  }
+}
