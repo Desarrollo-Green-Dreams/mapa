@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Clubhouse",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "Nombre": "CLUB HOUSE", "X": -76.4436577, "Y": -6.4348196, "URL": "https://www.google.com/maps?q=-6.4348196,-76.4436577&z=17&hl=es" }, "geometry": { "type": "Point", "coordinates": [ -76.443536463254759, -6.434790856080084 ] } }
+]
+}
